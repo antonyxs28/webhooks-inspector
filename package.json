@@ -1,0 +1,13 @@
+{
+  "name": "desafio-fullstack-webhook-inspect",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "api",
+      "web"
+    ]
+  },
+  "packageManager": "pnpm@10.32.1"
+}
